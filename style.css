@@ -176,7 +176,7 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; margin: 0; line-hei
   transition: background-color .18s ease;
 }
 .toggle-btn:hover { background: var(--yellow-light); }
-#login-form .btn { margin-top: 1.8rem; }
+#sign-in-form .btn { margin-top: .8rem; }
 #signup-form .btn { margin-top: 1.6rem; }
 .back-link { display: inline-block; margin-bottom: 1.1rem; color: var(--maroon); font-weight: 700; text-decoration: none; }
 .back-link:hover, .form-switch a:hover { text-decoration: underline; }
