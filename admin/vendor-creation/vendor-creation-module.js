@@ -126,9 +126,6 @@ export function setupVendorCreation(onInventoryChanged) {
       width: 280,
       color: { dark: '#4A281B', light: '#FFFFFF' }
     };
-    const qrNote = document.getElementById('qr-deploy-note');
-    let thumbnailIncluded = true;
-
     try {
       publicInfo.image = await createQrThumbnail(product.image);
       url.searchParams.set('d', base64UrlEncode(JSON.stringify(publicInfo)));
@@ -138,15 +135,11 @@ export function setupVendorCreation(onInventoryChanged) {
       delete publicInfo.image;
       url.searchParams.set('d', base64UrlEncode(JSON.stringify(publicInfo)));
       await QRCode.toCanvas(canvas, url.href, options);
-      thumbnailIncluded = false;
     }
 
     document.getElementById('qr-code').replaceChildren(canvas);
     document.getElementById('qr-product-name').textContent = product.name;
     document.getElementById('qr-product-sku').textContent = product.sku;
-    qrNote.textContent = thumbnailIncluded
-      ? "QR labels use this site's current address. Generate them from your deployed site before printing."
-      : 'The product photo was omitted to keep this QR code scannable. Generate labels from your deployed site before printing.';
     activeQrCanvas = canvas;
     qrDialog.showModal();
   }
