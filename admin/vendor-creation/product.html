@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffbea">
+  <title>Product details | AADAI UDAI</title>
+  <link rel="icon" type="image/png" href="../../assets/aadai-udai-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="product-page">
+  <header class="top-bar product-topbar">
+    <a class="top-brand" href="/">
+      <img src="../../assets/aadai-udai-logo.png" alt="">
+      <span>AADAI UDAI</span>
+    </a>
+    <span class="product-top-label">PRODUCT INFORMATION</span>
+  </header>
+  <main class="product-main">
+    <article class="public-product-card" id="public-product" aria-live="polite">
+      <div class="product-loading" id="product-loading">Loading product details&hellip;</div>
+      <div class="product-error" id="product-error" hidden>
+        <span class="success-mark" aria-hidden="true">!</span>
+        <h1>Product details unavailable</h1>
+        <p>This QR code may be incomplete or out of date. Please contact the store for assistance.</p>
+      </div>
+      <div class="public-product-details" id="product-details" hidden>
+        <p class="eyebrow">AADAI UDAI COLLECTION</p>
+        <img class="public-product-image" id="public-product-image" alt="" hidden>
+        <h1 id="public-product-name"></h1>
+        <p class="public-product-sku" id="public-product-sku"></p>
+        <p class="public-product-description" id="public-product-description"></p>
+        <div class="public-product-meta">
+          <div><span>Seller</span><strong id="public-product-vendor"></strong></div>
+          <div><span>Selling price</span><strong id="public-product-price"></strong></div>
+        </div>
+        <p class="public-product-footer">Everyday Elegance, Every Thread Matters.</p>
+      </div>
+    </article>
+  </main>
+  <script src="/app.bundle.js" defer></script>
+</body>
+</html>

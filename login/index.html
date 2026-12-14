@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Login | AADAI UDAI</title>
-  <link rel="icon" type="image/png" href="assets/aadai-udai-logo.png">
+  <meta name="theme-color" content="#fffbea">
+  <title>Sign in | AADAI UDAI</title>
+  <link rel="icon" type="image/png" href="../assets/aadai-udai-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body class="login-page">
   <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
@@ -16,20 +17,21 @@
     <section class="brand-panel" aria-label="AADAI UDAI brand">
       <div class="petal-band" aria-hidden="true"></div>
       <div class="brand-inner">
-        <a href="index.html"><img class="brand-logo" src="assets/aadai-udai-logo.png" alt="AADAI UDAI logo"></a>
+        <a href="/"><img class="brand-logo" src="../assets/aadai-udai-logo.png" alt="AADAI UDAI logo"></a>
         <h1 class="brand-name">AADAI UDAI</h1>
         <p class="brand-tagline">Everyday Elegance, Every Thread Matters.</p>
       </div>
     </section>
     <section class="form-panel">
       <div class="login-card">
-        <a class="back-link" href="index.html">&larr; Home</a>
-        <h2>Welcome back!</h2>
-        <p class="muted">Log in to continue to your account.</p>
-        <form id="login-form" novalidate>
+        <a class="back-link" href="/">&larr; Home</a>
+        <p class="eyebrow">ACCOUNT ACCESS</p>
+        <h2>Sign in</h2>
+        <p class="muted">Enter your account credentials to continue.</p>
+        <form id="sign-in-form" novalidate>
           <div class="field">
-            <label for="email">Email address</label>
-            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username" placeholder="Enter your username" required>
           </div>
           <div class="field">
             <label for="password">Password</label>
@@ -38,13 +40,12 @@
               <button type="button" class="toggle-btn" data-toggle-password="password" aria-label="Show password" aria-pressed="false">Show</button>
             </div>
           </div>
-          <button type="submit" class="btn btn-primary">Login</button>
+          <button type="submit" class="btn btn-primary">Sign in</button>
         </form>
-        <p class="form-switch">New to AADAI UDAI? <a href="create-account.html">Create an account</a></p>
       </div>
       <footer class="site-footer">&copy; 2026 AADAI UDAI. All Rights Reserved.</footer>
     </section>
   </main>
-  <script src="script.js"></script>
+  <script src="/app.bundle.js" defer></script>
 </body>
 </html>
