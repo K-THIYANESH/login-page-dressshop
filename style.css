@@ -159,6 +159,14 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; margin: 0; line-hei
 .field input:hover { border-color: var(--yellow); }
 .field input:focus { outline: none; border-color: var(--maroon); background: var(--white); box-shadow: 0 0 0 4px rgba(135, 61, 61, 0.14); }
 .field input.invalid { border-color: var(--error); box-shadow: 0 0 0 4px rgba(155, 44, 44, 0.12); }
+.password-label-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .45rem; }
+.password-label-row label { margin-bottom: 0; }
+.forgot-password-btn {
+  border: 0; background: transparent; color: var(--maroon);
+  font: 700 .82rem var(--font-body); cursor: pointer; padding: .15rem 0;
+}
+.forgot-password-btn:hover { text-decoration: underline; }
+.forgot-password-btn:focus-visible { outline: 2px solid var(--maroon); outline-offset: 3px; border-radius: 2px; }
 .password-wrap { position: relative; }
 .password-wrap input { padding-right: 4.6rem; }
 .toggle-btn {

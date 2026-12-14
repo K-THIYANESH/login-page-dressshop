@@ -49,4 +49,8 @@ export function setupLogin() {
       input.focus();
     });
   });
+
+  document.getElementById('forgot-password-btn')?.addEventListener('click', () => {
+    showToast('Contact the store administrator to reset your password.', 'info');
+  });
 }
